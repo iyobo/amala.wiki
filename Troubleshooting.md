@@ -1,4 +1,3 @@
-# Troubleshooting
 
 ## Amala not working/validating inputs with ESBuild
 ESBuild is fast, but it does not fully support decorators.

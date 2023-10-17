@@ -1,6 +1,6 @@
 # Troubleshooting
 
-## Why does Amala not work/validate inputs with ESBuild?
+## Amala not working/validating inputs with ESBuild
 ESBuild is fast, but it does not fully support decorators.
 That is a problem, as Amala is based on decorators.
 
